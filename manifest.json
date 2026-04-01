@@ -1,0 +1,21 @@
+{
+  "name": "케어 펄스 — 아빠 멘탈 체크인",
+  "short_name": "케어 펄스",
+  "description": "쌍둥이 아빠의 하루 멘탈 체크인 앱",
+  "start_url": "/care-pulse/",
+  "display": "standalone",
+  "background_color": "#f0f4f8",
+  "theme_color": "#1a2e4a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
